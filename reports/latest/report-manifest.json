@@ -2,7 +2,7 @@
   "artifacts": {
     "html": "report.html",
     "pdf": "report.pdf",
-    "report_manifest_sha256": "8371ab492914aa01db79b7ba5aab58463af9aff097484edf6f05c99852d2fc6e",
+    "report_manifest_sha256": "b6ee039764381a5d9dd85ba7181148009ae039ea6cd0c9f9d0c114c5aa2af42e",
     "trend_chart": "trend.svg"
   },
   "attribution": {
@@ -25,7 +25,7 @@
     "Repository language data excludes repositories with empty or unavailable GitHub language measurements from language-share denominators.",
     "No source failure has been recorded in the current state."
   ],
-  "generated_at_utc": "2026-12-05T03:22:02Z",
+  "generated_at_utc": "2026-12-06T03:22:40Z",
   "language_bytes": {
     "distributions": [
       {
@@ -114,15 +114,15 @@
     "embedded_font_stream": true,
     "page_count": 11,
     "page_one_extractable_characters": 766,
-    "uri_link_count": 302
+    "uri_link_count": 306
   },
   "population": {
     "observed_event_stream": {
       "active_selection_id": "event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb",
       "coverage": "observed source windows only; scoped to the recorded repository filter; not a complete commit census",
-      "successful_source_count": 73,
+      "successful_source_count": 74,
       "utc_window": {
-        "end_utc": "2026-12-04T01:00:00Z",
+        "end_utc": "2026-12-05T01:00:00Z",
         "start_utc": "2025-02-01T00:00:00Z"
       }
     },
@@ -138,8 +138,8 @@
         ],
         "selection_method": "supplied-repository-urls"
       },
-      "source_data_timestamp_utc": "2026-12-05T03:21:59Z",
-      "source_id": "panel:62270c2fcaa660bfdeaa529cec3ae57f5ffaacad4dd92af0b0b0d63f35871f26"
+      "source_data_timestamp_utc": "2026-12-06T03:22:37Z",
+      "source_id": "panel:4ec398d68de217a3fcd6473f2c9a37f14adc8c557871d77830c5e564557b8e8c"
     }
   },
   "reporting_language": "Declared attribution is evidence of an explicit declaration under the named rule version; it is not proof of code origin.",
@@ -2216,6 +2216,34 @@
       "status": "succeeded",
       "window_end_utc": "2026-12-04T01:00:00Z",
       "window_start_utc": "2026-12-04T00:00:00Z"
+    },
+    {
+      "accepted_records": 3,
+      "config_json": "{\"description\":\"A small, deterministic public repository panel. It is not a representative sample or GitHub-wide census.\",\"repositories\":[\"https://github.com/github/docs\",\"https://github.com/psf/requests\",\"https://github.com/pallets/flask\"],\"selection_method\":\"supplied-repository-urls\"}",
+      "content_sha256": "4ec398d68de217a3fcd6473f2c9a37f14adc8c557871d77830c5e564557b8e8c",
+      "kind": "repository-panel",
+      "message": null,
+      "observed_at_utc": "2026-12-06T03:22:37Z",
+      "records_seen": 3,
+      "source_id": "panel:4ec398d68de217a3fcd6473f2c9a37f14adc8c557871d77830c5e564557b8e8c",
+      "source_url": "https://api.github.com/",
+      "status": "succeeded",
+      "window_end_utc": null,
+      "window_start_utc": null
+    },
+    {
+      "accepted_records": 0,
+      "config_json": "{\"event_analysis_schema_version\":\"2\",\"event_selection_id\":\"event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb\",\"format\":\"gharchive-like-ndjson\",\"maximum_commit_objects\":50000,\"maximum_compressed_bytes\":262144000,\"maximum_decompressed_bytes\":1073741824,\"maximum_line_bytes\":4194304,\"maximum_records\":1000000,\"repository_filter\":[\"github/docs\",\"pallets/flask\",\"psf/requests\"],\"rule_version\":\"1.0.0\"}",
+      "content_sha256": "9ea0ad859b2dc0957aea8dbf0bab90c2b0ddfc95173ba155625fac9ad9db3559",
+      "kind": "observed-events",
+      "message": null,
+      "observed_at_utc": "2026-12-06T03:22:39Z",
+      "records_seen": 2861,
+      "source_id": "events:976f5a42b080f522f2972f77e842073f1384d1b03342d4b3d5f6fab8d9d9ab60",
+      "source_url": "https://data.gharchive.org/2026-12-05-0.json.gz",
+      "status": "succeeded",
+      "window_end_utc": "2026-12-05T01:00:00Z",
+      "window_start_utc": "2026-12-05T00:00:00Z"
     }
   ]
 }
