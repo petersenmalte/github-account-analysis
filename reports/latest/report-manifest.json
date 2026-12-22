@@ -2,7 +2,7 @@
   "artifacts": {
     "html": "report.html",
     "pdf": "report.pdf",
-    "report_manifest_sha256": "66886cb0757ac903e1e49da40dd002d4c8890e5b3e541cefc436b48dc5900971",
+    "report_manifest_sha256": "dbad8730db3be43c2daca324ca91a9f0df3a244858f757cf271f54ccc48fcd09",
     "trend_chart": "trend.svg"
   },
   "attribution": {
@@ -25,67 +25,67 @@
     "Repository language data excludes repositories with empty or unavailable GitHub language measurements from language-share denominators.",
     "No source failure has been recorded in the current state."
   ],
-  "generated_at_utc": "2026-12-21T03:23:35Z",
+  "generated_at_utc": "2026-12-22T03:20:38Z",
   "language_bytes": {
     "distributions": [
       {
-        "byte_weighted_share": 2.5738976746979423e-06,
+        "byte_weighted_share": 2.573887737312449e-06,
         "equal_repository_share": 1.0559792183289832e-05,
         "language": "CSS",
         "language_bytes": 18
       },
       {
-        "byte_weighted_share": 0.0007284130419395177,
-        "equal_repository_share": 0.00028147716164265296,
+        "byte_weighted_share": 0.0007284102296594232,
+        "equal_repository_share": 0.00028147590181696176,
         "language": "Dockerfile",
         "language_bytes": 5094
       },
       {
-        "byte_weighted_share": 0.0006946663835379225,
-        "equal_repository_share": 0.00048365299997693323,
+        "byte_weighted_share": 0.0006946637015479933,
+        "equal_repository_share": 0.00048365189868054473,
         "language": "HTML",
         "language_bytes": 4858
       },
       {
-        "byte_weighted_share": 0.0010841828983088777,
-        "equal_repository_share": 0.0004189556025862966,
+        "byte_weighted_share": 0.0010841787124612774,
+        "equal_repository_share": 0.0004189537274393805,
         "language": "JavaScript",
         "language_bytes": 7582
       },
       {
-        "byte_weighted_share": 0.00036134663466453893,
+        "byte_weighted_share": 0.0003613452395660311,
         "equal_repository_share": 0.002145356157138212,
         "language": "Makefile",
         "language_bytes": 2527
       },
       {
-        "byte_weighted_share": 0.13694293883346667,
+        "byte_weighted_share": 0.1369424101198402,
         "equal_repository_share": 0.6641599309548114,
         "language": "Python",
         "language_bytes": 957681
       },
       {
-        "byte_weighted_share": 0.028875557052229387,
-        "equal_repository_share": 0.011158243155930336,
+        "byte_weighted_share": 0.028875445568566083,
+        "equal_repository_share": 0.011158193214253665,
         "language": "SCSS",
         "language_bytes": 201935
       },
       {
-        "byte_weighted_share": 0.0020157908622342718,
-        "equal_repository_share": 0.000881512317380949,
+        "byte_weighted_share": 0.0020157830796051998,
+        "equal_repository_share": 0.0008815088787047788,
         "language": "Shell",
         "language_bytes": 14097
       },
       {
-        "byte_weighted_share": 0.8292945303959441,
-        "equal_repository_share": 0.3204603118583499,
+        "byte_weighted_share": 0.8292951894610164,
+        "equal_repository_share": 0.32046036947497175,
         "language": "TypeScript",
-        "language_bytes": 5799493
+        "language_bytes": 5799520
       }
     ],
     "eligible_repositories": 3,
     "repositories_without_measured_code": 0,
-    "total_measured_language_bytes": 6993285
+    "total_measured_language_bytes": 6993312
   },
   "limitations": {
     "biases": [
@@ -114,15 +114,15 @@
     "embedded_font_stream": true,
     "page_count": 13,
     "page_one_extractable_characters": 766,
-    "uri_link_count": 366
+    "uri_link_count": 370
   },
   "population": {
     "observed_event_stream": {
       "active_selection_id": "event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb",
       "coverage": "observed source windows only; scoped to the recorded repository filter; not a complete commit census",
-      "successful_source_count": 89,
+      "successful_source_count": 90,
       "utc_window": {
-        "end_utc": "2026-12-20T01:00:00Z",
+        "end_utc": "2026-12-21T01:00:00Z",
         "start_utc": "2025-02-01T00:00:00Z"
       }
     },
@@ -138,8 +138,8 @@
         ],
         "selection_method": "supplied-repository-urls"
       },
-      "source_data_timestamp_utc": "2026-12-21T03:23:32Z",
-      "source_id": "panel:5258a3206c95e86576169e8159ad01684445432a9d7622311b186397beb58804"
+      "source_data_timestamp_utc": "2026-12-22T03:20:35Z",
+      "source_id": "panel:3d7a41c73776c58e9ec26a43e27fbd53b07f5ef70a7eedb85d2bf16318f17534"
     }
   },
   "reporting_language": "Declared attribution is evidence of an explicit declaration under the named rule version; it is not proof of code origin.",
@@ -2664,6 +2664,34 @@
       "status": "succeeded",
       "window_end_utc": "2026-12-20T01:00:00Z",
       "window_start_utc": "2026-12-20T00:00:00Z"
+    },
+    {
+      "accepted_records": 3,
+      "config_json": "{\"description\":\"A small, deterministic public repository panel. It is not a representative sample or GitHub-wide census.\",\"repositories\":[\"https://github.com/github/docs\",\"https://github.com/psf/requests\",\"https://github.com/pallets/flask\"],\"selection_method\":\"supplied-repository-urls\"}",
+      "content_sha256": "3d7a41c73776c58e9ec26a43e27fbd53b07f5ef70a7eedb85d2bf16318f17534",
+      "kind": "repository-panel",
+      "message": null,
+      "observed_at_utc": "2026-12-22T03:20:35Z",
+      "records_seen": 3,
+      "source_id": "panel:3d7a41c73776c58e9ec26a43e27fbd53b07f5ef70a7eedb85d2bf16318f17534",
+      "source_url": "https://api.github.com/",
+      "status": "succeeded",
+      "window_end_utc": null,
+      "window_start_utc": null
+    },
+    {
+      "accepted_records": 0,
+      "config_json": "{\"event_analysis_schema_version\":\"2\",\"event_selection_id\":\"event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb\",\"format\":\"gharchive-like-ndjson\",\"maximum_commit_objects\":50000,\"maximum_compressed_bytes\":262144000,\"maximum_decompressed_bytes\":1073741824,\"maximum_line_bytes\":4194304,\"maximum_records\":1000000,\"repository_filter\":[\"github/docs\",\"pallets/flask\",\"psf/requests\"],\"rule_version\":\"1.0.0\"}",
+      "content_sha256": "0e80a51da05745bd8061b9485763f440e5b15526f0c77ca05b713fe78054d8d2",
+      "kind": "observed-events",
+      "message": null,
+      "observed_at_utc": "2026-12-22T03:20:38Z",
+      "records_seen": 4681,
+      "source_id": "events:2e01167f53f79253c76707d79c6ecc8cd03afbb09607b87e2bb3e8cbe98a9bdf",
+      "source_url": "https://data.gharchive.org/2026-12-21-0.json.gz",
+      "status": "succeeded",
+      "window_end_utc": "2026-12-21T01:00:00Z",
+      "window_start_utc": "2026-12-21T00:00:00Z"
     }
   ]
 }
