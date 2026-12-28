@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-27T03:22:10Z",
+  "generated_at_utc": "2026-12-28T03:23:43Z",
   "has_recorded_source_failures": false,
-  "latest_panel_source_id": "panel:10920748a8601a8b9dae3d1e1195c29ab3d33de21bdc40fcaf96841b01f53405",
+  "latest_panel_source_id": "panel:8580529d5e4e286cbe2c8ba0ebf1d9cceac4529cce26ebeab09681bdcf8160d5",
   "schema_version": "current-status/v1",
   "source_statuses": [
     {
@@ -2883,6 +2883,36 @@
       "status": "succeeded",
       "window_end_utc": null,
       "window_start_utc": null
+    },
+    {
+      "accepted_records": 3,
+      "content_sha256": "8580529d5e4e286cbe2c8ba0ebf1d9cceac4529cce26ebeab09681bdcf8160d5",
+      "created_at_utc": "2026-12-28T03:23:41Z",
+      "input_path": null,
+      "kind": "repository-panel",
+      "message": null,
+      "observed_at_utc": "2026-12-28T03:23:40Z",
+      "records_seen": 3,
+      "source_id": "panel:8580529d5e4e286cbe2c8ba0ebf1d9cceac4529cce26ebeab09681bdcf8160d5",
+      "source_url": "https://api.github.com/",
+      "status": "succeeded",
+      "window_end_utc": null,
+      "window_start_utc": null
+    },
+    {
+      "accepted_records": 0,
+      "content_sha256": "eaff35ff9d871f7bddc2e38a47ec21f241c6d93b559da4a05fd530c80f3adeca",
+      "created_at_utc": "2026-12-28T03:23:42Z",
+      "input_path": "data/inbox/2026-12-27-0.json.gz",
+      "kind": "observed-events",
+      "message": null,
+      "observed_at_utc": "2026-12-28T03:23:42Z",
+      "records_seen": 3239,
+      "source_id": "events:c29bf289e92e23f9902e95b7bc09dc5806a7506addc04bcc7cfb5b8d08611b14",
+      "source_url": "https://data.gharchive.org/2026-12-27-0.json.gz",
+      "status": "succeeded",
+      "window_end_utc": "2026-12-27T01:00:00Z",
+      "window_start_utc": "2026-12-27T00:00:00Z"
     }
   ],
   "staleness_note": "No recorded source failures."
