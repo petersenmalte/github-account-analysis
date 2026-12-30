@@ -2,7 +2,7 @@
   "artifacts": {
     "html": "report.html",
     "pdf": "report.pdf",
-    "report_manifest_sha256": "dfda045600f35c4a085fbc422467cab07bdf484f0f2e3ed0dcbe23de25950e54",
+    "report_manifest_sha256": "d79208b8d9d64e01dc666196b3e25321b9ad0993b895fff83d66270f61df4c64",
     "trend_chart": "trend.svg"
   },
   "attribution": {
@@ -25,7 +25,7 @@
     "Repository language data excludes repositories with empty or unavailable GitHub language measurements from language-share denominators.",
     "No source failure has been recorded in the current state."
   ],
-  "generated_at_utc": "2026-12-29T03:28:33Z",
+  "generated_at_utc": "2026-12-30T03:22:22Z",
   "language_bytes": {
     "distributions": [
       {
@@ -112,17 +112,17 @@
   ],
   "pdf_validation": {
     "embedded_font_stream": true,
-    "page_count": 13,
+    "page_count": 14,
     "page_one_extractable_characters": 766,
-    "uri_link_count": 398
+    "uri_link_count": 402
   },
   "population": {
     "observed_event_stream": {
       "active_selection_id": "event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb",
       "coverage": "observed source windows only; scoped to the recorded repository filter; not a complete commit census",
-      "successful_source_count": 97,
+      "successful_source_count": 98,
       "utc_window": {
-        "end_utc": "2026-12-28T01:00:00Z",
+        "end_utc": "2026-12-29T01:00:00Z",
         "start_utc": "2025-02-01T00:00:00Z"
       }
     },
@@ -138,8 +138,8 @@
         ],
         "selection_method": "supplied-repository-urls"
       },
-      "source_data_timestamp_utc": "2026-12-29T03:28:29Z",
-      "source_id": "panel:55f9fc5d2a0409fcf21820cc443b531f0cc5844f2334020874c253a9fedceedc"
+      "source_data_timestamp_utc": "2026-12-30T03:22:18Z",
+      "source_id": "panel:263e3ab8a9a2cedaea81451692ae02e715b1bc0423d84ba83def6f413027446f"
     }
   },
   "reporting_language": "Declared attribution is evidence of an explicit declaration under the named rule version; it is not proof of code origin.",
@@ -2888,6 +2888,34 @@
       "status": "succeeded",
       "window_end_utc": "2026-12-28T01:00:00Z",
       "window_start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "accepted_records": 3,
+      "config_json": "{\"description\":\"A small, deterministic public repository panel. It is not a representative sample or GitHub-wide census.\",\"repositories\":[\"https://github.com/github/docs\",\"https://github.com/psf/requests\",\"https://github.com/pallets/flask\"],\"selection_method\":\"supplied-repository-urls\"}",
+      "content_sha256": "263e3ab8a9a2cedaea81451692ae02e715b1bc0423d84ba83def6f413027446f",
+      "kind": "repository-panel",
+      "message": null,
+      "observed_at_utc": "2026-12-30T03:22:18Z",
+      "records_seen": 3,
+      "source_id": "panel:263e3ab8a9a2cedaea81451692ae02e715b1bc0423d84ba83def6f413027446f",
+      "source_url": "https://api.github.com/",
+      "status": "succeeded",
+      "window_end_utc": null,
+      "window_start_utc": null
+    },
+    {
+      "accepted_records": 0,
+      "config_json": "{\"event_analysis_schema_version\":\"2\",\"event_selection_id\":\"event-selection:777b294d403bfd22b5b9804116f14a21df1764356fbd57819be3afd22b3cd9eb\",\"format\":\"gharchive-like-ndjson\",\"maximum_commit_objects\":50000,\"maximum_compressed_bytes\":262144000,\"maximum_decompressed_bytes\":1073741824,\"maximum_line_bytes\":4194304,\"maximum_records\":1000000,\"repository_filter\":[\"github/docs\",\"pallets/flask\",\"psf/requests\"],\"rule_version\":\"1.0.0\"}",
+      "content_sha256": "6f47224c7b4d074b89e8f2e6510f0e4e1ea3d448a811365fa2feba53a75f6ac2",
+      "kind": "observed-events",
+      "message": null,
+      "observed_at_utc": "2026-12-30T03:22:21Z",
+      "records_seen": 3509,
+      "source_id": "events:5c228ba8bc8ef14aa7929212ec6186ee066cbd0b26436a611654d4208bd2e7c7",
+      "source_url": "https://data.gharchive.org/2026-12-29-0.json.gz",
+      "status": "succeeded",
+      "window_end_utc": "2026-12-29T01:00:00Z",
+      "window_start_utc": "2026-12-29T00:00:00Z"
     }
   ]
 }
